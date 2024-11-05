@@ -37,3 +37,42 @@ FAILED test_ExpenseForecast.py::TestExpenseForecastMethods::test_evaluate_compos
 Chat GPT had some GREAT advice regarding coverage!!!
 apparently you can end a line with '# pragma: no cover' and it will not get counted in coverage
 also use asserts instead of if branches that are never crossed!!
+
+
+Name                              Stmts   Miss  Cover
+-----------------------------------------------------
+Account.py                           92      6    93%
+AccountMilestone.py                  13      1    92%
+AccountSet.py                       521    119    77%
+BudgetItem.py                        59      3    95%
+BudgetSet.py                         80     19    76%
+CompositeMilestone.py                24      1    96%
+ExpenseForecast.py                 4180   2364    43%
+ForecastHandler.py                 1376   1315     4%
+MemoMilestone.py                     14      1    93%
+MemoRule.py                          51      3    94%
+MemoRuleSet.py                       83     10    88%
+MilestoneSet.py                     224    162    28%
+__init__.py                           0      0   100%
+generate_date_sequence.py            42      1    98%
+log_methods.py                      141     52    63%
+multithread_test.py                  27     20    26%
+test_Account.py                      14      0   100%
+test_AccountMilestone.py             12      0   100%
+test_AccountSet.py                   81     28    65%
+test_BudgetItem.py                   13      0   100%
+test_BudgetSet.py                    42      0   100%
+test_CompositeMilestone.py           20      0   100%
+test_ExpenseForecast.py             216     41    81%
+test_ForecastHandler.py               0      0   100%
+test_ForecastRunner.py                0      0   100%
+test_ForecastSet.py                   0      0   100%
+test_MemoMilestone.py                10      0   100%
+test_MemoRule.py                     11      0   100%
+test_MemoRuleSet.py                  68      0   100%
+test_MilestoneSet.py                  0      0   100%
+test_calculateMinimumPayment.py     108    104     4%
+test_ef_cli.py                        0      0   100%
+tqdm_test.py                         14      0   100%
+-----------------------------------------------------
+TOTAL                              7536   4250    44%
